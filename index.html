@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Micheal Oluwapelumi Realty | Your Trusted Property Partner</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Micheal Oluwapelumi Realty offers premium luxury real estate services. Search top houses, apartments, land, and estates. Your trusted property partner.">
+  <meta name="keywords" content="Real Estate, Luxury Mansion, Apartments, Land, Commercial Property, Micheal Oluwapelumi, Lagos, Abuja, Nigeria">
+  <meta name="author" content="Micheal Oluwapelumi Realty">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0F172A',     // Dark Navy Blue
+            secondary: '#1E3A8A',   // Royal Blue
+            accent: '#3B82F6',      // Bright Blue
+            bgLight: '#F8FAFC',
+            textDark: '#1F2937'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            headings: ['Poppins', 'sans-serif']
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0', transform: 'scale(0.95)' },
+              '100%': { opacity: '1', transform: 'scale(1)' }
+            },
+            slideUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' }
+            }
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.5s ease-out forwards',
+            'slide-up': 'slideUp 0.6s ease-out forwards'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-bgLight text-textDark flex flex-col min-h-screen">
+
+  <!-- 1. HEADER / NAVIGATION -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent py-4 px-6 md:px-12 flex items-center justify-between">
+    <!-- Inline SVG Logo -->
+    <a href="index.html" class="flex items-center gap-2" id="nav-logo-link">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-10 md:h-12 w-auto" viewBox="0 0 240 50" fill="none">
+        <!-- Badge emblem -->
+        <rect x="6" y="5" width="40" height="40" rx="10" fill="#0F172A"/>
+        <path d="M11 25 L26 13 L41 25" stroke="#3B82F6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Silhouettes inside -->
+        <path d="M16 40 V28 H24 V40 Z" fill="#1E3A8A"/>
+        <path d="M24 40 V32 H32 V40 Z" fill="#3B82F6"/>
+        <!-- MO Initials -->
+        <text x="26" y="27" text-anchor="middle" fill="#FFFFFF" font-family="Poppins" font-size="9" font-weight="900" letter-spacing="-0.5">MO</text>
+        
+        <!-- Texts -->
+        <text x="54" y="20" fill="#0F172A" font-family="Poppins" font-size="12" font-weight="800" letter-spacing="0.5">MICHEAL OLUWAPELUMI</text>
+        <text x="54" y="32" fill="#1E3A8A" font-family="Poppins" font-size="10" font-weight="700" letter-spacing="2">REALTY</text>
+        <text x="54" y="42" fill="#3B82F6" font-family="Inter" font-size="6.5" font-weight="600" letter-spacing="0.5">YOUR TRUSTED PROPERTY PARTNER</text>
+      </svg>
+    </a>
+
+    <!-- Desktop Navigation Links -->
+    <nav class="hidden lg:flex items-center gap-8">
+      <a href="index.html" class="font-semibold text-primary hover:text-accent transition-colors py-2 border-b-2 border-accent">Home</a>
+      <a href="properties.html" class="font-medium text-slate-700 hover:text-accent transition-colors py-2 border-b-2 border-transparent hover:border-accent">Properties</a>
+      <a href="about.html" class="font-medium text-slate-700 hover:text-accent transition-colors py-2 border-b-2 border-transparent hover:border-accent">About Us</a>
+      <a href="contact.html" class="font-medium text-slate-700 hover:text-accent transition-colors py-2 border-b-2 border-transparent hover:border-accent">Contact</a>
+    </nav>
+
+    <!-- Header Actions -->
+    <div class="hidden lg:flex items-center gap-4">
+      <a href="tel:09068205995" class="flex items-center gap-2 text-primary font-semibold text-sm">
+        <div class="w-8 h-8 rounded-full bg-blue-50 flex items-center justify-center text-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+        </div>
+        <span>09068205995</span>
+      </a>
+      <a href="properties.html" class="px-6 py-2.5 bg-primary text-white hover:bg-secondary font-semibold rounded-xl transition-all shadow-sm">Explore Properties</a>
+    </div>
+
+    <!-- Mobile Navigation Toggle -->
+    <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-800 focus:outline-none" aria-label="Toggle Navigation Menu">
+      <!-- Menu Open SVG -->
+      <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+      <!-- Menu Close SVG (hidden initially) -->
+      <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </header>
+
+  <!-- Mobile Menu Drawer (hidden by default) -->
+  <div id="mobile-menu" class="fixed inset-0 z-40 bg-white/95 backdrop-blur-md hidden pt-24 px-6 flex flex-col gap-6 lg:hidden">
+    <nav class="flex flex-col gap-5 text-lg font-semibold text-slate-800">
+      <a href="index.html" class="py-2 border-b border-slate-100 hover:text-accent">Home</a>
+      <a href="properties.html" class="py-2 border-b border-slate-100 hover:text-accent">Properties</a>
+      <a href="about.html" class="py-2 border-b border-slate-100 hover:text-accent">About Us</a>
+      <a href="contact.html" class="py-2 border-b border-slate-100 hover:text-accent">Contact</a>
+    </nav>
+    <div class="flex flex-col gap-4 mt-6">
+      <a href="tel:09068205995" class="flex items-center justify-center gap-2 py-3 border border-slate-200 rounded-xl text-primary font-bold">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+        </svg>
+        <span>09068205995</span>
+      </a>
+      <a href="properties.html" class="py-3 bg-primary text-white text-center font-bold rounded-xl shadow-md">Browse Catalog</a>
+    </div>
+  </div>
+
+  <!-- 2. HERO SECTION -->
+  <section class="relative min-h-[90vh] flex items-center justify-center pt-24 px-6 md:px-12 bg-cover bg-center" style="background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.85)), url('assets/images/hero_bg.png');">
+    <div class="max-w-6xl w-full text-center flex flex-col items-center">
+      <span class="px-4 py-1.5 bg-blue-800/80 text-white rounded-full text-xs font-semibold uppercase tracking-wider mb-6 backdrop-blur-sm animate-fade-in">EXCLUSIVE LUXURY REAL ESTATE</span>
+      <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight max-w-4xl font-headings mb-4 animate-slide-up">
+        Discover Your Dream Home With A Trusted Partner
+      </h1>
+      <p class="text-slate-200 text-sm md:text-lg max-w-2xl font-light mb-12 animate-slide-up" style="animation-delay: 0.1s;">
+        Micheal Oluwapelumi Realty offers the most premium portfolio of luxury homes, apartments, commercial spaces, and lands. Your premium lifestyle begins here.
+      </p>
+
+      <!-- Integrated Search Form Box -->
+      <div class="w-full max-w-4xl bg-white p-4 md:p-6 rounded-2xl md:rounded-3xl shadow-2xl border border-slate-100 reveal-on-scroll reveal-slide-up">
+        <form action="properties.html" method="GET" class="grid grid-cols-1 md:grid-cols-4 gap-4 items-center">
+          <!-- Search input -->
+          <div class="flex flex-col text-left">
+            <label for="home-search" class="text-xs text-slate-400 font-semibold uppercase tracking-wider mb-1.5 pl-1">Search Keywords</label>
+            <div class="relative">
+              <input type="text" id="home-search" name="search" placeholder="e.g. Villa, Penthouse, Lekki" class="w-full pl-9 pr-3 py-2.5 bg-slate-50 border border-slate-100 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-800 text-sm text-slate-800 font-medium">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4.5 w-4.5 absolute left-3 top-3.5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+            </div>
+          </div>
+          
+          <!-- Category selector -->
+          <div class="flex flex-col text-left">
+            <label for="home-category" class="text-xs text-slate-400 font-semibold uppercase tracking-wider mb-1.5 pl-1">Property Category</label>
+            <select id="home-category" name="category" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-100 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-800 text-sm text-slate-800 font-semibold cursor-pointer">
+              <option value="all">All Categories</option>
+              <option value="Houses">Houses</option>
+              <option value="Apartments">Apartments</option>
+              <option value="Land">Land</option>
+              <option value="Commercial Properties">Commercial</option>
+              <option value="Estates">Estates</option>
+              <option value="Luxury Homes">Luxury Homes</option>
+            </select>
+          </div>
+
+          <!-- Location Selector -->
+          <div class="flex flex-col text-left">
+            <label for="home-location" class="text-xs text-slate-400 font-semibold uppercase tracking-wider mb-1.5 pl-1">Location</label>
+            <select id="home-location" name="location" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-100 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-800 text-sm text-slate-800 font-semibold cursor-pointer">
+              <option value="all">All Locations</option>
+              <option value="Ikoyi">Ikoyi, Lagos</option>
+              <option value="Lekki">Lekki, Lagos</option>
+              <option value="Victoria Island">Victoria Island</option>
+              <option value="Maitama">Maitama, Abuja</option>
+              <option value="Epe">Epe, Lagos</option>
+              <option value="Ajah">Ajah, Lagos</option>
+            </select>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-4 md:pt-5 h-full">
+            <button type="submit" class="w-full h-11 bg-blue-800 hover:bg-slate-900 text-white font-bold rounded-xl transition-all shadow-md flex items-center justify-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+              <span>Search Properties</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CATEGORIES SECTION -->
+  <section class="py-20 px-6 md:px-12 max-w-6xl mx-auto w-full">
+    <div class="text-center mb-12">
+      <span class="text-xs font-extrabold text-blue-800 uppercase tracking-widest pl-1">CLASSIFICATIONS</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-primary font-headings mt-1">Property Categories</h2>
+      <p class="text-slate-500 max-w-lg mx-auto text-sm mt-3">Explore hand-picked real estate listings categorized to simplify your property search.</p>
+    </div>
+
+    <!-- Categories Grid (counted dynamically via JS) -->
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6" id="categories-container">
+      <!-- Loading placeholders -->
+      <div class="shimmer-bg h-36 rounded-2xl"></div>
+      <div class="shimmer-bg h-36 rounded-2xl"></div>
+      <div class="shimmer-bg h-36 rounded-2xl"></div>
+      <div class="shimmer-bg h-36 rounded-2xl"></div>
+      <div class="shimmer-bg h-36 rounded-2xl"></div>
+      <div class="shimmer-bg h-36 rounded-2xl"></div>
+    </div>
+  </section>
+
+  <!-- 4. FEATURED PROPERTIES -->
+  <section class="py-20 px-6 md:px-12 bg-slate-50 w-full border-y border-slate-100">
+    <div class="max-w-6xl mx-auto w-full">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <span class="text-xs font-extrabold text-blue-800 uppercase tracking-widest pl-1">CURATED SELECTIONS</span>
+          <h2 class="text-3xl md:text-4xl font-extrabold text-primary font-headings mt-1">Featured Listings</h2>
+          <p class="text-slate-500 text-sm mt-3">Check out our highest rated luxury listings recommended by Micheal Oluwapelumi.</p>
+        </div>
+        <a href="properties.html" class="group mt-4 md:mt-0 flex items-center gap-2 font-bold text-blue-800 hover:text-primary transition-colors text-sm">
+          <span>View All Properties</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Grid loaded dynamically from data.js -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="featured-grid">
+        <!-- Load items dynamically -->
+        <div class="shimmer-bg h-[400px] rounded-2xl"></div>
+        <div class="shimmer-bg h-[400px] rounded-2xl"></div>
+        <div class="shimmer-bg h-[400px] rounded-2xl"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WHY CHOOSE US & STATISTICS -->
+  <section class="py-20 px-6 md:px-12 max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+    <div class="reveal-on-scroll reveal-slide-left">
+      <span class="text-xs font-extrabold text-blue-800 uppercase tracking-widest pl-1">OUR VALUE PROPOSITION</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-primary font-headings mt-1 mb-6">Why Choose Micheal Oluwapelumi Realty</h2>
+      
+      <div class="flex flex-col gap-6">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-blue-50 text-blue-800 flex items-center justify-center shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-slate-900 font-semibold text-lg">Verified Secure Deals</h4>
+            <p class="text-slate-500 text-sm mt-1">Every property listing listed on our website goes through thorough legal inspection, registration, and title verification checks.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-blue-50 text-blue-800 flex items-center justify-center shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-slate-900 font-semibold text-lg">Flexible Pricing Systems</h4>
+            <p class="text-slate-500 text-sm mt-1">We facilitate smooth negotiations between buyers and sellers, guaranteeing premium prices and tailored installment options.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-blue-50 text-blue-800 flex items-center justify-center shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-slate-900 font-semibold text-lg">24/7 Premium Client Support</h4>
+            <p class="text-slate-500 text-sm mt-1">Your queries are solved instantly. We guide you from selecting a site plan all the way to final property deed documentation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Statistics Dashboard Grid -->
+    <div class="grid grid-cols-2 gap-6 reveal-on-scroll reveal-slide-right">
+      <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm text-center">
+        <div class="text-4xl md:text-5xl font-black text-slate-900 font-headings mb-2">500+</div>
+        <div class="text-slate-500 text-xs md:text-sm font-semibold uppercase tracking-wider">Properties Listed</div>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm text-center">
+        <div class="text-4xl md:text-5xl font-black text-blue-800 font-headings mb-2">250+</div>
+        <div class="text-slate-500 text-xs md:text-sm font-semibold uppercase tracking-wider">Happy Clients</div>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm text-center">
+        <div class="text-4xl md:text-5xl font-black text-blue-800 font-headings mb-2">150+</div>
+        <div class="text-slate-500 text-xs md:text-sm font-semibold uppercase tracking-wider">Properties Sold</div>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm text-center">
+        <div class="text-4xl md:text-5xl font-black text-slate-900 font-headings mb-2">10+</div>
+        <div class="text-slate-500 text-xs md:text-sm font-semibold uppercase tracking-wider">Cities Covered</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TESTIMONIALS SECTION -->
+  <section class="py-20 px-6 md:px-12 bg-primary text-white w-full overflow-hidden">
+    <div class="max-w-4xl mx-auto text-center flex flex-col items-center">
+      <span class="text-xs font-extrabold text-blue-400 uppercase tracking-widest mb-2 pl-1">REVIEWS & FEEDBACK</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold font-headings text-white mb-10">Client Testimonials</h2>
+      
+      <!-- Static Slide Carousel with responsive wrapper -->
+      <div class="w-full relative min-h-[220px]">
+        <div class="transition-opacity duration-500 block" id="testimonial-1">
+          <svg class="h-10 w-10 text-blue-500 mx-auto mb-6 opacity-30" fill="currentColor" viewBox="0 0 32 32">
+            <path d="M10 8c-3.3 0-6 2.7-6 6v10h10V14H8c0-2.2 1.8-4 4-4V8zm14 0c-3.3 0-6 2.7-6 6v10h10V14h-6c0-2.2 1.8-4 4-4V8z"/>
+          </svg>
+          <blockquote class="text-base md:text-xl font-light italic leading-relaxed max-w-2xl mx-auto">
+            "Acquiring my penthouse in Lekki Phase 1 through Micheal Oluwapelumi Realty was a premium experience. The transaction was completely transparent, and they took care of all the documentation details."
+          </blockquote>
+          <cite class="block font-semibold mt-6 text-blue-400 font-headings not-italic text-sm uppercase tracking-wider">Femi Alao</cite>
+          <span class="text-slate-400 text-xs mt-1 block">Penthouse Owner, Lekki</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CALL TO ACTION (CTA) -->
+  <section class="py-20 px-6 md:px-12 bg-white w-full border-t border-slate-100">
+    <div class="max-w-4xl mx-auto text-center reveal-on-scroll reveal-slide-up">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-primary font-headings leading-tight">Ready to Secure Your Next Premium Property?</h2>
+      <p class="text-slate-500 max-w-xl mx-auto text-sm mt-4 leading-relaxed">Let's help you discover the perfect residence, commercial plaza, or investment lands. Get in touch with us for a guided private consultation.</p>
+      
+      <div class="flex flex-col sm:flex-row gap-4 items-center justify-center mt-10">
+        <a href="contact.html" class="w-full sm:w-auto px-8 py-3.5 bg-blue-800 text-white font-bold rounded-xl hover:bg-slate-900 transition-all shadow-md">Schedule a Consultation</a>
+        <a href="properties.html" class="w-full sm:w-auto px-8 py-3.5 bg-slate-50 border border-slate-200 text-slate-800 font-bold rounded-xl hover:bg-slate-100 transition-all">Search Available listings</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER -->
+  <footer class="bg-primary text-slate-400 pt-16 pb-8 px-6 md:px-12 w-full mt-auto border-t border-slate-800">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+      <!-- About / Branding Column -->
+      <div class="flex flex-col gap-4">
+        <!-- Logo in Footer -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-auto text-white" viewBox="0 0 240 50" fill="none">
+          <rect x="6" y="5" width="40" height="40" rx="10" fill="#1E3A8A"/>
+          <path d="M11 25 L26 13 L41 25" stroke="#3B82F6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16 40 V28 H24 V40 Z" fill="#0F172A"/>
+          <path d="M24 40 V32 H32 V40 Z" fill="#3B82F6"/>
+          <text x="26" y="27" text-anchor="middle" fill="#FFFFFF" font-family="Poppins" font-size="9" font-weight="900" letter-spacing="-0.5">MO</text>
+          
+          <text x="54" y="20" fill="#FFFFFF" font-family="Poppins" font-size="12" font-weight="800" letter-spacing="0.5">MICHEAL OLUWAPELUMI</text>
+          <text x="54" y="32" fill="#3B82F6" font-family="Poppins" font-size="10" font-weight="700" letter-spacing="2">REALTY</text>
+          <text x="54" y="42" fill="#E2E8F0" font-family="Inter" font-size="6.5" font-weight="600" letter-spacing="0.5">YOUR TRUSTED PROPERTY PARTNER</text>
+        </svg>
+        <p class="text-sm font-light leading-relaxed mt-2">Providing unparalleled luxury real estate consultancy services, land sales, properties leasing, and estate investments. Your premium broker in Nigeria.</p>
+      </div>
+
+      <!-- Navigation links -->
+      <div>
+        <h4 class="text-white font-bold text-base mb-4 font-headings">Quick Links</h4>
+        <ul class="flex flex-col gap-2.5 text-sm font-medium">
+          <li><a href="index.html" class="hover:text-white transition-colors">Home Dashboard</a></li>
+          <li><a href="properties.html" class="hover:text-white transition-colors">Property Catalogs</a></li>
+          <li><a href="about.html" class="hover:text-white transition-colors">Our Story & Mission</a></li>
+          <li><a href="contact.html" class="hover:text-white transition-colors">Contact Agents</a></li>
+        </ul>
+      </div>
+
+      <!-- Categories Links -->
+      <div>
+        <h4 class="text-white font-bold text-base mb-4 font-headings">Our Listings</h4>
+        <ul class="flex flex-col gap-2.5 text-sm font-medium">
+          <li><a href="properties.html?category=Houses" class="hover:text-white transition-colors">Houses & Mansions</a></li>
+          <li><a href="properties.html?category=Apartments" class="hover:text-white transition-colors">Luxury Apartments</a></li>
+          <li><a href="properties.html?category=Land" class="hover:text-white transition-colors">Prime Land Plots</a></li>
+          <li><a href="properties.html?category=Commercial Properties" class="hover:text-white transition-colors">Commercial spaces</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact details -->
+      <div>
+        <h4 class="text-white font-bold text-base mb-4 font-headings">Contact Details</h4>
+        <ul class="flex flex-col gap-3.5 text-sm">
+          <li class="flex items-center gap-2.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4.5 w-4.5 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            <a href="tel:09068205995" class="hover:text-white font-medium">09068205995</a>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4.5 w-4.5 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            <a href="mailto:adekunlemicheal544@gmail.com" class="hover:text-white font-medium break-all">adekunlemicheal544@gmail.com</a>
+          </li>
+          <li class="flex gap-2.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>Plot 12, Admiralty Way, Lekki Phase 1, Lagos, Nigeria</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom copyrights / Social Media -->
+    <div class="max-w-6xl mx-auto pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-medium uppercase tracking-wider">
+      <div>&copy; 2026 Micheal Oluwapelumi Realty. All rights reserved.</div>
+      <div class="flex items-center gap-4 text-base">
+        <a href="https://facebook.com" target="_blank" class="hover:text-white transition-colors" aria-label="Facebook">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.8z"/></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" class="hover:text-white transition-colors" aria-label="Instagram">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="hover:text-white transition-colors" aria-label="LinkedIn">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 9. WHATSAPP FLOATING BUTTON -->
+  <div class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3 pointer-events-none">
+    <!-- Chat Bubble (appears after timeout) -->
+    <div id="whatsapp-bubble" class="scale-0 opacity-0 pointer-events-auto bg-white text-slate-800 px-5 py-4 rounded-2xl shadow-xl border border-slate-100 max-w-[280px] origin-bottom-right transition-all duration-500 mb-1">
+      <button id="whatsapp-close" class="absolute top-2 right-2 text-slate-400 hover:text-slate-600 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="flex gap-3 items-start pr-2">
+        <div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center flex-shrink-0 text-sm mt-0.5 font-bold">MO</div>
+        <div>
+          <h5 class="text-xs font-bold text-slate-900">Micheal Oluwapelumi</h5>
+          <p class="text-[11px] text-emerald-500 font-medium mb-1.5 flex items-center gap-1">
+            <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-ping"></span> Online
+          </p>
+          <p class="text-xs text-slate-500 leading-relaxed font-light">Hello! How can we assist you with property buying or land inspections today?</p>
+        </div>
+      </div>
+      <a href="https://wa.me/2349068205995?text=Hello%20Micheal%20Oluwapelumi%20Realty,%20I%20am%20interested%20in%20learning%20more%20about%20your%20properties." target="_blank" id="whatsapp-send-btn" class="mt-3 block w-full py-2 bg-emerald-500 hover:bg-emerald-600 text-white text-center text-xs font-bold rounded-lg transition-colors">Start WhatsApp Chat</a>
+    </div>
+
+    <!-- Main Widget Trigger -->
+    <button id="whatsapp-widget" class="pointer-events-auto w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-105 active:scale-95 focus:outline-none" aria-label="Chat with Agent on WhatsApp">
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12.012 2c-5.506 0-9.988 4.482-9.988 9.988 0 1.761.459 3.472 1.332 4.984l-1.356 4.962 5.087-1.333c1.455.794 3.094 1.213 4.757 1.213h.005c5.505 0 9.988-4.482 9.988-9.988 0-2.661-1.036-5.163-2.92-7.051C17.027 3.036 14.524 2 12.012 2zm6.757 14.072c-.276.776-1.398 1.41-1.921 1.493-.475.076-.988.138-3.076-.732-2.673-1.111-4.385-3.83-4.518-4.009-.133-.178-1.077-1.431-1.077-2.73 0-1.299.683-1.938.927-2.196.244-.258.533-.324.71-.324h.511c.155 0 .367.012.533.401.178.412.611 1.488.667 1.6.056.111.09.244.012.4-.078.156-.156.256-.3.423-.144.167-.312.345-.445.467-.144.133-.298.278-.122.578.176.3.788 1.298 1.688 2.099.9.801 1.655 1.05 1.932 1.161.277.111.444.09.611-.09.166-.178.71-.822.9-.101.189.178.533.689 1.133.99.6.3 1 .5 1.133.589.133.09.2.133.09.434z"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- 10. BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="fixed bottom-24 right-6 z-40 w-11 h-11 bg-primary text-white border border-slate-700/50 hover:bg-blue-800 rounded-full flex items-center justify-center shadow-lg opacity-0 pointer-events-none translate-y-5 transition-all duration-300 focus:outline-none" aria-label="Back to Top">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- Script links -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  
+  <!-- Inline script to populate dynamic categories count and featured cards -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Populate Category Counts and icons
+      const categoriesContainer = document.getElementById("categories-container");
+      if (categoriesContainer) {
+        categoriesContainer.innerHTML = "";
+        
+        const catMap = [
+          { name: "Houses", icon: `
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+            </svg>
+          `},
+          { name: "Apartments", icon: `
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1M9 15h1m-1 4h1m4-4h1m-1 4h1" />
+            </svg>
+          `},
+          { name: "Land", icon: `
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          `},
+          { name: "Commercial Properties", icon: `
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          `},
+          { name: "Estates", icon: `
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+            </svg>
+          `},
+          { name: "Luxury Homes", icon: `
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+            </svg>
+          `}
+        ];
+
+        catMap.forEach(cat => {
+          const count = propertiesData.filter(p => p.category === cat.name).length;
+          const displayLabel = cat.name === "Commercial Properties" ? "Commercial" : cat.name;
+          
+          const box = document.createElement("a");
+          box.href = `properties.html?category=${encodeURIComponent(cat.name)}`;
+          box.className = "bg-white p-6 rounded-2xl border border-slate-100 flex flex-col items-center justify-center text-center premium-shadow group";
+          
+          box.innerHTML = `
+            <div class="w-14 h-14 bg-slate-50 group-hover:bg-blue-50 text-blue-800 rounded-2xl flex items-center justify-center mb-4 shadow-sm border border-slate-100/50 transition-colors">
+              ${cat.icon}
+            </div>
+            <h3 class="text-slate-900 font-bold text-sm tracking-wide group-hover:text-blue-800 transition-colors">${displayLabel}</h3>
+            <span class="text-slate-400 text-xs font-semibold mt-1">${count} ${count === 1 ? 'Listing' : 'Listings'}</span>
+          `;
+          categoriesContainer.appendChild(box);
+        });
+      }
+
+      // 2. Populate Featured Grid
+      const featuredGrid = document.getElementById("featured-grid");
+      if (featuredGrid) {
+        featuredGrid.innerHTML = "";
+        
+        const featured = propertiesData.filter(p => p.featured).slice(0, 3);
+        
+        featured.forEach(prop => {
+          const formattedPrice = formatPrice(prop.price);
+          const typeBadge = prop.type === "rent" ? "For Rent" : "For Sale";
+          const mainImage = prop.images[0] || "assets/images/villa.png";
+
+          let specsHTML = "";
+          if (prop.bedrooms !== null || prop.bathrooms !== null || prop.area !== null) {
+            specsHTML = `
+              <div class="flex items-center justify-between text-slate-500 text-xs border-t border-slate-100 pt-4 mt-auto">
+                ${prop.bedrooms !== null ? `
+                  <div class="flex items-center gap-1.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                    </svg>
+                    <span>${prop.bedrooms} Beds</span>
+                  </div>
+                ` : ""}
+                ${prop.bathrooms !== null ? `
+                  <div class="flex items-center gap-1.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 4H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-2m-4-1v8m0 0l3-3m-3 3L9 8m-5 5h2.586a1 1 0 01.707.293l2.414 2.414a1 1 0 00.707.293h3.172a1 1 0 00.707-.293l2.414-2.414a1 1 0 01.707-.293H20" />
+                    </svg>
+                    <span>${prop.bathrooms} Baths</span>
+                  </div>
+                ` : ""}
+                ${prop.area !== null ? `
+                  <div class="flex items-center gap-1.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5v-4m0 4h-4m4 0l-5-5" />
+                    </svg>
+                    <span>${prop.area} sqm</span>
+                  </div>
+                ` : ""}
+              </div>
+            `;
+          }
+
+          const card = document.createElement("div");
+          card.className = "bg-white rounded-2xl overflow-hidden border border-slate-100 premium-shadow flex flex-col reveal-on-scroll reveal-slide-up";
+          
+          card.innerHTML = `
+            <div class="relative overflow-hidden aspect-[4/3] group">
+              <img src="${mainImage}" alt="${prop.title}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+              <div class="absolute top-4 left-4 flex flex-col gap-2 z-10">
+                <span class="px-3 py-1 bg-slate-900/90 text-white text-xs font-semibold rounded-full backdrop-blur-sm shadow-sm">${prop.category}</span>
+                <span class="px-3 py-1 bg-amber-500 text-slate-950 text-xs font-bold rounded-full shadow-sm flex items-center gap-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3" viewBox="0 0 20 20" fill="currentColor">
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </svg>
+                  Featured
+                </span>
+              </div>
+              <span class="absolute top-4 right-4 px-3 py-1 bg-blue-800 text-white text-xs font-semibold rounded-full shadow-sm">${typeBadge}</span>
+            </div>
+
+            <div class="p-6 flex-grow flex flex-col">
+              <div class="text-blue-800 font-bold text-xl mb-1.5">${formattedPrice}</div>
+              <h3 class="text-slate-900 font-semibold text-lg hover:text-blue-800 transition-colors mb-2 line-clamp-1">
+                <a href="property-details.html?id=${prop.id}">${prop.title}</a>
+              </h3>
+              <p class="flex items-center gap-1 text-slate-500 text-sm mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span>${prop.location}</span>
+              </p>
+
+              ${specsHTML}
+              
+              <a href="property-details.html?id=${prop.id}" class="mt-5 w-full text-center py-2.5 bg-slate-50 text-slate-800 hover:bg-blue-800 hover:text-white font-semibold rounded-xl transition-all duration-300 flex items-center justify-center gap-1.5 text-sm">
+                <span>View Details</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          `;
+          featuredGrid.appendChild(card);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

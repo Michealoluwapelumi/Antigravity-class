@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Micheal Oluwapelumi Realty</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Get in touch with Micheal Oluwapelumi Realty. Contact us for property inquiries, land inspections, and luxury home sales.">
+  <meta name="keywords" content="Contact Micheal Oluwapelumi, Real estate phone, buy property Lagos, book inspection Epe">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0F172A',
+            secondary: '#1E3A8A',
+            accent: '#3B82F6',
+            bgLight: '#F8FAFC',
+            textDark: '#1F2937'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            headings: ['Poppins', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-bgLight text-textDark flex flex-col min-h-screen">
+
+  <!-- 1. HEADER / NAVIGATION -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent py-4 px-6 md:px-12 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-10 md:h-12 w-auto" viewBox="0 0 240 50" fill="none">
+        <rect x="6" y="5" width="40" height="40" rx="10" fill="#0F172A"/>
+        <path d="M11 25 L26 13 L41 25" stroke="#3B82F6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M16 40 V28 H24 V40 Z" fill="#1E3A8A"/>
+        <path d="M24 40 V32 H32 V40 Z" fill="#3B82F6"/>
+        <text x="26" y="27" text-anchor="middle" fill="#FFFFFF" font-family="Poppins" font-size="9" font-weight="900" letter-spacing="-0.5">MO</text>
+        
+        <text x="54" y="20" fill="#0F172A" font-family="Poppins" font-size="12" font-weight="800" letter-spacing="0.5">MICHEAL OLUWAPELUMI</text>
+        <text x="54" y="32" fill="#1E3A8A" font-family="Poppins" font-size="10" font-weight="700" letter-spacing="2">REALTY</text>
+        <text x="54" y="42" fill="#3B82F6" font-family="Inter" font-size="6.5" font-weight="600" letter-spacing="0.5">YOUR TRUSTED PROPERTY PARTNER</text>
+      </svg>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-8">
+      <a href="index.html" class="font-medium text-slate-700 hover:text-accent transition-colors py-2 border-b-2 border-transparent hover:border-accent">Home</a>
+      <a href="properties.html" class="font-medium text-slate-700 hover:text-accent transition-colors py-2 border-b-2 border-transparent hover:border-accent">Properties</a>
+      <a href="about.html" class="font-medium text-slate-700 hover:text-accent transition-colors py-2 border-b-2 border-transparent hover:border-accent">About Us</a>
+      <a href="contact.html" class="font-semibold text-primary hover:text-accent transition-colors py-2 border-b-2 border-accent">Contact</a>
+    </nav>
+
+    <div class="hidden lg:flex items-center gap-4">
+      <a href="tel:09068205995" class="flex items-center gap-2 text-primary font-semibold text-sm">
+        <div class="w-8 h-8 rounded-full bg-blue-50 flex items-center justify-center text-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+        </div>
+        <span>09068205995</span>
+      </a>
+      <a href="properties.html" class="px-6 py-2.5 bg-primary text-white hover:bg-secondary font-semibold rounded-xl transition-all shadow-sm">Explore Properties</a>
+    </div>
+
+    <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-800 focus:outline-none" aria-label="Toggle Navigation Menu">
+      <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+      <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div id="mobile-menu" class="fixed inset-0 z-40 bg-white/95 backdrop-blur-md hidden pt-24 px-6 flex flex-col gap-6 lg:hidden">
+    <nav class="flex flex-col gap-5 text-lg font-semibold text-slate-800">
+      <a href="index.html" class="py-2 border-b border-slate-100 hover:text-accent">Home</a>
+      <a href="properties.html" class="py-2 border-b border-slate-100 hover:text-accent">Properties</a>
+      <a href="about.html" class="py-2 border-b border-slate-100 hover:text-accent">About Us</a>
+      <a href="contact.html" class="py-2 border-b border-slate-100 hover:text-accent">Contact</a>
+    </nav>
+    <div class="flex flex-col gap-4 mt-6">
+      <a href="tel:09068205995" class="flex items-center justify-center gap-2 py-3 border border-slate-200 rounded-xl text-primary font-bold">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+        </svg>
+        <span>09068205995</span>
+      </a>
+      <a href="properties.html" class="py-3 bg-primary text-white text-center font-bold rounded-xl shadow-md">Browse Catalog</a>
+    </div>
+  </div>
+
+  <!-- 2. BREADCRUMBS & BANNER -->
+  <section class="bg-primary text-white pt-32 pb-16 px-6 md:px-12 w-full text-center">
+    <div class="max-w-6xl mx-auto">
+      <span class="text-xs text-blue-400 font-extrabold tracking-widest uppercase mb-2 block">MICHEAL OLUWAPELUMI REALTY</span>
+      <h1 class="text-3xl md:text-5xl font-black font-headings mb-4">Contact Agent</h1>
+      <div class="flex items-center justify-center gap-2 text-slate-400 text-sm font-medium">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <span class="text-white">Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CONTACT CHANNELS & FORM -->
+  <main class="py-20 px-6 md:px-12 max-w-6xl mx-auto w-full flex-grow grid grid-cols-1 lg:grid-cols-12 gap-16">
+    
+    <!-- Left details layout (5 cols) -->
+    <div class="lg:col-span-5 flex flex-col gap-10 reveal-on-scroll reveal-slide-left">
+      <div>
+        <span class="text-xs font-extrabold text-blue-800 uppercase tracking-widest pl-1">GET IN TOUCH</span>
+        <h2 class="text-3xl font-extrabold text-primary font-headings mt-1 mb-4">Let's Discuss Your Next Move</h2>
+        <p class="text-slate-500 font-light text-sm leading-relaxed">Whether you are listing an oceanfront mansion in Ikoyi, looking to purchase Epe land tracts, or seeking high-yield commercial investments, our expert support advisors are available to guide you.</p>
+      </div>
+
+      <!-- Information Lists -->
+      <div class="flex flex-col gap-6">
+        <!-- Physical Office -->
+        <div class="flex gap-4 items-start">
+          <div class="w-11 h-11 bg-blue-50 text-blue-800 rounded-xl flex items-center justify-center shadow-sm shrink-0 border border-slate-100/50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5.5 w-5.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-slate-900 font-bold text-sm uppercase tracking-wider mb-1">Office Address</h4>
+            <p class="text-slate-600 text-sm font-light leading-relaxed">Plot 12, Admiralty Way, Lekki Phase 1, Lagos, Nigeria.</p>
+          </div>
+        </div>
+
+        <!-- Phone Lines -->
+        <div class="flex gap-4 items-start">
+          <div class="w-11 h-11 bg-blue-50 text-blue-800 rounded-xl flex items-center justify-center shadow-sm shrink-0 border border-slate-100/50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5.5 w-5.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-slate-900 font-bold text-sm uppercase tracking-wider mb-1">Call Support</h4>
+            <p class="text-slate-600 text-sm font-medium"><a href="tel:09068205995" class="hover:text-blue-800">09068205995</a></p>
+            <p class="text-slate-400 text-xs font-light mt-0.5">Mon - Sat: 8:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+
+        <!-- Email Channels -->
+        <div class="flex gap-4 items-start">
+          <div class="w-11 h-11 bg-blue-50 text-blue-800 rounded-xl flex items-center justify-center shadow-sm shrink-0 border border-slate-100/50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5.5 w-5.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-slate-900 font-bold text-sm uppercase tracking-wider mb-1">Email Inquiries</h4>
+            <p class="text-slate-600 text-sm font-medium"><a href="mailto:adekunlemicheal544@gmail.com" class="hover:text-blue-800 break-all">adekunlemicheal544@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Links Grid -->
+      <div class="border-t border-slate-100 pt-8 flex items-center gap-6">
+        <span class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Follow Us</span>
+        <div class="flex gap-4 text-slate-700 text-lg">
+          <a href="https://facebook.com" class="hover:text-blue-800 transition-colors" target="_blank" aria-label="Facebook">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+          </a>
+          <a href="https://instagram.com" class="hover:text-blue-800 transition-colors" target="_blank" aria-label="Instagram">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://linkedin.com" class="hover:text-blue-800 transition-colors" target="_blank" aria-label="LinkedIn">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right contact form (7 cols) -->
+    <div class="lg:col-span-7 bg-white p-8 rounded-3xl border border-slate-100 shadow-sm reveal-on-scroll reveal-slide-right">
+      <h3 class="text-slate-900 font-bold text-xl mb-6 font-headings">Send Us A Message</h3>
+      
+      <form id="main-contact-form" onsubmit="handleContactForm(event, 'main-contact-form')" class="flex flex-col gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-1.5">
+            <label for="contact-name" class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Your Name</label>
+            <input type="text" id="contact-name" placeholder="Full Name" required class="w-full px-3.5 py-3 bg-slate-50 border border-slate-100 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-800 text-sm text-slate-800">
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="contact-email" class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Email Address</label>
+            <input type="email" id="contact-email" placeholder="email@example.com" required class="w-full px-3.5 py-3 bg-slate-50 border border-slate-100 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-800 text-sm text-slate-800">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-1.5">
+            <label for="contact-phone" class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Phone Number</label>
+            <input type="tel" id="contact-phone" placeholder="Phone Number" required class="w-full px-3.5 py-3 bg-slate-50 border border-slate-100 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-800 text-sm text-slate-800">
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="contact-subject" class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Subject</label>
+            <select id="contact-subject" required class="w-full px-3.5 py-3 bg-slate-50 border border-slate-100 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-800 text-sm text-slate-800 font-medium cursor-pointer">
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Property Buying">Buying Property</option>
+              <option value="Property Selling">Selling Property</option>
+              <option value="Land Inspection">Land Inspection Bookings</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <label for="contact-message" class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Message Description</label>
+          <textarea id="contact-message" rows="5" placeholder="Please write details about your real-estate query..." required class="w-full px-3.5 py-3 bg-slate-50 border border-slate-100 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-800 text-sm text-slate-800 resize-none"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 bg-blue-800 hover:bg-slate-900 text-white font-bold rounded-xl transition-all shadow-md mt-2">Send Secure Message</button>
+      </form>
+    </div>
+
+  </main>
+
+  <!-- 4. STYLIZED MAP SECTION -->
+  <section class="w-full px-6 md:px-12 pb-20 max-w-6xl mx-auto">
+    <div class="bg-white p-4 rounded-3xl border border-slate-100 shadow-sm overflow-hidden flex flex-col">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-4 border-b border-slate-50">
+        <div>
+          <h4 class="text-slate-900 font-bold text-base font-headings">Office Location Headquarters</h4>
+          <p class="text-slate-400 text-xs mt-0.5">Plot 12, Admiralty Way, Lekki Phase 1, Lagos</p>
+        </div>
+        <span class="px-3 py-1 bg-blue-50 text-blue-800 font-semibold text-xs rounded-full">HQ Operations</span>
+      </div>
+      
+      <!-- Stylized Vector Map block (premium custom vector design) -->
+      <div class="relative w-full h-80 rounded-2xl overflow-hidden mt-4 bg-slate-900/95 flex flex-col items-center justify-center text-center p-6 select-none">
+        
+        <!-- Grid overlay pattern -->
+        <div class="absolute inset-0 opacity-15" style="background-image: radial-gradient(circle, #3b82f6 1px, transparent 1px); background-size: 20px 20px;"></div>
+        
+        <!-- Stylized path lines representing streets -->
+        <svg class="absolute inset-0 w-full h-full stroke-blue-500/25 stroke-2 fill-none stroke-dasharray-[5,5]" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <path d="M0,20 Q50,40 100,20" />
+          <path d="M0,80 L100,50" />
+          <path d="M30,0 L30,100" stroke-width="3" class="stroke-blue-500/35" />
+          <path d="M75,0 Q60,50 75,100" />
+        </svg>
+
+        <!-- Lagoon / Water element -->
+        <div class="absolute bottom-0 left-0 right-0 h-20 bg-blue-950/70 border-t border-blue-900/40 backdrop-blur-sm flex items-center justify-center text-blue-400 text-xs font-bold font-headings tracking-widest uppercase">
+          Lagos Lagoon
+        </div>
+
+        <!-- Pulse locator pin for Admiralty Way -->
+        <div class="relative z-10 flex flex-col items-center">
+          <span class="absolute inline-flex h-12 w-12 rounded-full bg-blue-800/40 animate-ping"></span>
+          <span class="absolute inline-flex h-6 w-6 rounded-full bg-blue-800/80"></span>
+          
+          <div class="relative mt-8 px-4 py-2.5 bg-white text-slate-800 border border-slate-100 rounded-xl shadow-2xl flex flex-col items-center max-w-[200px]">
+            <div class="text-[10px] font-extrabold text-blue-800 uppercase tracking-wider">Micheal Oluwapelumi Realty</div>
+            <div class="text-[9px] text-slate-500 font-medium mt-0.5 text-center leading-normal">Plot 12, Admiralty Way, Lekki Phase 1</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FOOTER -->
+  <footer class="bg-primary text-slate-400 pt-16 pb-8 px-6 md:px-12 w-full mt-auto border-t border-slate-800">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+      <div class="flex flex-col gap-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-auto text-white" viewBox="0 0 240 50" fill="none">
+          <rect x="6" y="5" width="40" height="40" rx="10" fill="#1E3A8A"/>
+          <path d="M11 25 L26 13 L41 25" stroke="#3B82F6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16 40 V28 H24 V40 Z" fill="#0F172A"/>
+          <path d="M24 40 V32 H32 V40 Z" fill="#3B82F6"/>
+          <text x="26" y="27" text-anchor="middle" fill="#FFFFFF" font-family="Poppins" font-size="9" font-weight="900" letter-spacing="-0.5">MO</text>
+          
+          <text x="54" y="20" fill="#FFFFFF" font-family="Poppins" font-size="12" font-weight="800" letter-spacing="0.5">MICHEAL OLUWAPELUMI</text>
+          <text x="54" y="32" fill="#3B82F6" font-family="Poppins" font-size="10" font-weight="700" letter-spacing="2">REALTY</text>
+          <text x="54" y="42" fill="#E2E8F0" font-family="Inter" font-size="6.5" font-weight="600" letter-spacing="0.5">YOUR TRUSTED PROPERTY PARTNER</text>
+        </svg>
+        <p class="text-sm font-light leading-relaxed mt-2">Providing unparalleled luxury real estate consultancy services, land sales, properties leasing, and estate investments. Your premium broker in Nigeria.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-bold text-base mb-4 font-headings">Quick Links</h4>
+        <ul class="flex flex-col gap-2.5 text-sm font-medium">
+          <li><a href="index.html" class="hover:text-white transition-colors">Home Dashboard</a></li>
+          <li><a href="properties.html" class="hover:text-white transition-colors">Property Catalogs</a></li>
+          <li><a href="about.html" class="hover:text-white transition-colors">Our Story & Mission</a></li>
+          <li><a href="contact.html" class="hover:text-white transition-colors">Contact Agents</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold text-base mb-4 font-headings">Our Listings</h4>
+        <ul class="flex flex-col gap-2.5 text-sm font-medium">
+          <li><a href="properties.html?category=Houses" class="hover:text-white transition-colors">Houses & Mansions</a></li>
+          <li><a href="properties.html?category=Apartments" class="hover:text-white transition-colors">Luxury Apartments</a></li>
+          <li><a href="properties.html?category=Land" class="hover:text-white transition-colors">Prime Land Plots</a></li>
+          <li><a href="properties.html?category=Commercial Properties" class="hover:text-white transition-colors">Commercial spaces</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold text-base mb-4 font-headings">Contact Details</h4>
+        <ul class="flex flex-col gap-3.5 text-sm">
+          <li class="flex items-center gap-2.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4.5 w-4.5 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            <a href="tel:09068205995" class="hover:text-white font-medium">09068205995</a>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4.5 w-4.5 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            <a href="mailto:adekunlemicheal544@gmail.com" class="hover:text-white font-medium break-all">adekunlemicheal544@gmail.com</a>
+          </li>
+          <li class="flex gap-2.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+            </svg>
+            <span>Plot 12, Admiralty Way, Lekki Phase 1, Lagos, Nigeria</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-medium uppercase tracking-wider">
+      <div>&copy; 2026 Micheal Oluwapelumi Realty. All rights reserved.</div>
+      <div class="flex items-center gap-4 text-base">
+        <a href="https://facebook.com" target="_blank" class="hover:text-white transition-colors" aria-label="Facebook">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.8z"/></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" class="hover:text-white transition-colors" aria-label="Instagram">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="hover:text-white transition-colors" aria-label="LinkedIn">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 5. WHATSAPP FLOATING BUTTON -->
+  <div class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3 pointer-events-none">
+    <div id="whatsapp-bubble" class="scale-0 opacity-0 pointer-events-auto bg-white text-slate-800 px-5 py-4 rounded-2xl shadow-xl border border-slate-100 max-w-[280px] origin-bottom-right transition-all duration-500 mb-1">
+      <button id="whatsapp-close" class="absolute top-2 right-2 text-slate-400 hover:text-slate-600 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="flex gap-3 items-start pr-2">
+        <div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center flex-shrink-0 text-sm mt-0.5 font-bold">MO</div>
+        <div>
+          <h5 class="text-xs font-bold text-slate-900">Micheal Oluwapelumi</h5>
+          <p class="text-[11px] text-emerald-500 font-medium mb-1.5 flex items-center gap-1">
+            <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-ping"></span> Online
+          </p>
+          <p class="text-xs text-slate-500 leading-relaxed font-light">Hello! How can we assist you with property buying or land inspections today?</p>
+        </div>
+      </div>
+      <a href="https://wa.me/2349068205995?text=Hello%20Micheal%20Oluwapelumi%20Realty,%20I%20am%20interested%20in%20learning%20more%20about%20your%20properties." target="_blank" class="mt-3 block w-full py-2 bg-emerald-500 hover:bg-emerald-600 text-white text-center text-xs font-bold rounded-lg transition-colors">Start WhatsApp Chat</a>
+    </div>
+
+    <button id="whatsapp-widget" class="pointer-events-auto w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-105 active:scale-95 focus:outline-none" aria-label="Chat with Agent on WhatsApp">
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12.012 2c-5.506 0-9.988 4.482-9.988 9.988 0 1.761.459 3.472 1.332 4.984l-1.356 4.962 5.087-1.333c1.455.794 3.094 1.213 4.757 1.213h.005c5.505 0 9.988-4.482 9.988-9.988 0-2.661-1.036-5.163-2.92-7.051C17.027 3.036 14.524 2 12.012 2zm6.757 14.072c-.276.776-1.398 1.41-1.921 1.493-.475.076-.988.138-3.076-.732-2.673-1.111-4.385-3.83-4.518-4.009-.133-.178-1.077-1.431-1.077-2.73 0-1.299.683-1.938.927-2.196.244-.258.533-.324.71-.324h.511c.155 0 .367.012.533.401.178.412.611 1.488.667 1.6.056.111.09.244.012.4-.078.156-.156.256-.3.423-.144.167-.312.345-.445.467-.144.133-.298.278-.122.578.176.3.788 1.298 1.688 2.099.9.801 1.655 1.05 1.932 1.161.277.111.444.09.611-.09.166-.178.71-.822.9-.101.189.178.533.689 1.133.99.6.3 1 .5 1.133.589.133.09.2.133.09.434z"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- 6. BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="fixed bottom-24 right-6 z-40 w-11 h-11 bg-primary text-white border border-slate-700/50 hover:bg-blue-800 rounded-full flex items-center justify-center shadow-lg opacity-0 pointer-events-none translate-y-5 transition-all duration-300 focus:outline-none" aria-label="Back to Top">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- Script links -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
